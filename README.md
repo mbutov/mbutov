@@ -23,8 +23,9 @@ context, define the quality gates, and review the result.
   [asdf-tomcat](https://github.com/asdf-community/asdf-tomcat) - asdf
   plugins maintained in asdf-community.
 
-Bormotograf and version 2 of the cloner are built with coding agents: the
-commit history shows the pace and the checks around it.
+Bormotograf and version 2 of the cloner are built with coding agents, version 1
+of the cloner was written by hand: the commit history shows the pace and the
+checks around it.
 
 ## CV
 
