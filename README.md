@@ -1,18 +1,36 @@
-### Hi there 👋
+# Maxim Butov
 
-My public CV: https://mbutov.github.io/cv/cv_maxim_butov_en.html
+Software architect and Java backend lead from Minsk, Belarus.
+Over 20 years of server-side systems: internet and mobile banking, and an
+electronic transport documents system on Temporal and Kafka that handles
+about 30,000 electronic waybills a day.
 
-<!--
-**mbutov/mbutov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Since 2026 I develop with coding agents every day (Claude Code, Cursor,
+OpenCode): agents write most of the code, I set the task, prepare the
+context, define the quality gates, and review the result.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* [Bormotograf](https://github.com/mbutov/bormotograf) - offline Russian
+  speech recognition and synthesis for AI agents and people: voice chat
+  with an agent, call and meeting transcription; MCP server, Claude Code
+  plugin. Python, Rust.
+* [sugar-cubes-cloner](https://github.com/sugar-cubes/sugar-cubes-cloner) -
+  deep cloning of Java object graphs, Java 8 to 28, on Maven Central.
+* [menu-typo](https://github.com/mbutov/menu-typo) - typo-tolerant
+  matching for dmenu and rofi. C.
+* [asdf-jetbrains](https://github.com/asdf-community/asdf-jetbrains),
+  [asdf-tomcat](https://github.com/asdf-community/asdf-tomcat) - asdf
+  plugins maintained in asdf-community.
+
+Bormotograf and version 2 of the cloner are built with coding agents: the
+commit history shows the pace and the checks around it.
+
+## CV
+
+* English: [HTML](https://mbutov.github.io/cv/cv_maxim_butov_en.html),
+  [PDF](https://mbutov.github.io/cv/cv_maxim_butov_en.pdf),
+  [Markdown](https://mbutov.github.io/cv/cv_maxim_butov_en.md)
+* Русский: [HTML](https://mbutov.github.io/cv/cv_maxim_butov_ru.html),
+  [PDF](https://mbutov.github.io/cv/cv_maxim_butov_ru.pdf)
+* Site: <https://mbutov.github.io>
