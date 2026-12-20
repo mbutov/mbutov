@@ -33,5 +33,6 @@ checks around it.
   [PDF](https://mbutov.github.io/cv/cv_maxim_butov_en.pdf),
   [Markdown](https://mbutov.github.io/cv/cv_maxim_butov_en.md)
 * Русский: [HTML](https://mbutov.github.io/cv/cv_maxim_butov_ru.html),
-  [PDF](https://mbutov.github.io/cv/cv_maxim_butov_ru.pdf)
+  [PDF](https://mbutov.github.io/cv/cv_maxim_butov_ru.pdf),
+  [Markdown](https://mbutov.github.io/cv/cv_maxim_butov_ru.md)
 * Site: <https://mbutov.github.io>
