@@ -15,6 +15,11 @@ context, define the quality gates, and review the result.
   speech recognition and synthesis for AI agents and people: voice chat
   with an agent, call and meeting transcription; MCP server, Claude Code
   plugin. Python, Rust.
+* [viberdb](https://github.com/mbutov/viberdb) - read-only command line
+  access to the local history of Viber Desktop on Linux, macOS and
+  Windows: chats, messages, contacts and files as text, TSV or JSON Lines,
+  for people and AI agents; [documentation](https://mbutov.github.io/viberdb/).
+  Rust.
 * [sugar-cubes-cloner](https://github.com/sugar-cubes/sugar-cubes-cloner) -
   deep cloning of Java object graphs, Java 8 to 28, on Maven Central.
 * [menu-typo](https://github.com/mbutov/menu-typo) - typo-tolerant
@@ -23,9 +28,9 @@ context, define the quality gates, and review the result.
   [asdf-tomcat](https://github.com/asdf-community/asdf-tomcat) - asdf
   plugins maintained in asdf-community.
 
-Bormotograf and version 2 of the cloner are built with coding agents, version 1
-of the cloner was written by hand: the commit history shows the pace and the
-checks around it.
+Bormotograf, viberdb and version 2 of the cloner are built with coding
+agents, version 1 of the cloner was written by hand: the commit history
+shows the pace and the checks around it.
 
 ## CV
 
