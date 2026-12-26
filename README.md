@@ -15,11 +15,12 @@ context, define the quality gates, and review the result.
   speech recognition and synthesis for AI agents and people: voice chat
   with an agent, call and meeting transcription; MCP server, Claude Code
   plugin. Python, Rust.
-* [viberdb](https://github.com/mbutov/viberdb) - read-only command line
-  access to the local history of Viber Desktop on Linux, macOS and
+* [viberdb](https://github.com/mbutov/viberdb) - read-only CLI and MCP
+  server for the local history of Viber Desktop on Linux, macOS and
   Windows: chats, messages, contacts and files as text, TSV or JSON Lines,
-  for people and AI agents; [documentation](https://mbutov.github.io/viberdb/).
-  Rust.
+  export to HTML, a backup copy that keeps itself up to date;
+  [documentation](https://mbutov.github.io/viberdb/). Rust, developed from
+  specifications with GitHub Spec Kit.
 * [sugar-cubes-cloner](https://github.com/sugar-cubes/sugar-cubes-cloner) -
   deep cloning of Java object graphs, Java 8 to 28, on Maven Central.
 * [menu-typo](https://github.com/mbutov/menu-typo) - typo-tolerant
