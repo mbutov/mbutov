@@ -1,9 +1,11 @@
 # Maxim Butov
 
 Software architect and Java backend lead from Minsk, Belarus.
-Over 20 years of server-side systems: internet and mobile banking, and an
-electronic transport documents system on Temporal and Kafka that handles
-about 30,000 electronic waybills a day.
+Over 20 years of server-side systems. From 2014 to 2023 I designed
+internet and mobile banking systems: Rosbank (over 4 million customers),
+UkrSibbank, Raiffeisen Bank Aval, and a mobile bank for ManGo, a payment
+company in the UAE. My latest project is an electronic transport documents
+system on Temporal and Kafka that handles about 30,000 waybills a day.
 
 Since 2026 I develop with coding agents every day (Claude Code, Cursor,
 OpenCode): agents write most of the code, I set the task, prepare the
